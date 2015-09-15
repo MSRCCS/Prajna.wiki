@@ -5,7 +5,7 @@ The Prajna package can be installed from [Nuget](https://www.nuget.org/packages/
 
 > PM> Install-Package Prajna -Pre
 
-Please note that it is still in pre-release phase. 
+Please note that it is still in _pre-release phase_. 
 
 The package contains
 * Libraries (under lib/net45) that are used for develop Prajna applications
