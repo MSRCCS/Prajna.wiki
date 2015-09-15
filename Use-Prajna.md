@@ -17,6 +17,10 @@ The package contains
 ## Deployment
 _coming soon_
 
+## Documentation
+* [Prajna: Cloud Service and Interactive Big Data Analytics (Distributed Platform Building Leverage Functional Programming)](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
+* [API references](http://msrccs.github.io/Prajna/reference/index.html)
+
 ## Data Analytics Examples
 * [Examples for C# users](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/CSharpExamples)
 * [Examples for F# users](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples)
