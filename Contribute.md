@@ -1,0 +1,1 @@
+This page contains information and instructions on contributing to Prajna project.
