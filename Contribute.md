@@ -12,3 +12,10 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
 4. Once it is ready, submit a [pull request](https://help.github.com/articles/creating-a-pull-request/) for merging back to [MSRCCS/Prajna](https://github.com/MSRCCS/Prajna). 
   * Sometimes, there might be trivial commits that should be squashed before creating the pull request. Please read [here](https://github.com/ginatrapani/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit) and [here](http://makandracards.com/makandra/527-squash-several-git-commits-into-a-single-commit) on how to do it.
 5. The pull request will be built by AppVeyor, reviewed, and merged when taken.
+
+## Build
+
+1. Prajna is using [FAKE](http://fsharp.github.io/FAKE/) for build. 
+2. On Windows, please install [Visual Studio 2015](https://www.visualstudio.com/en-us/products/vs-2015-product-editions.aspx), then open [VS 2015 Command Prompt](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx), type 
+> build
+
