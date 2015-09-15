@@ -43,5 +43,7 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
    * In Test -> Test Settings -> Default Processor Architecture, select "x64"
    * Open Test Explorer via Test -> Windows -> Test Explorer
    * Rebuild the solution, the tests should show up in Test Explorer
+4. Other VS tips
+   * [Enable parallel build for F# projects](https://github.com/Microsoft/visualfsharp/pull/487#issuecomment-110292017)
 
     
