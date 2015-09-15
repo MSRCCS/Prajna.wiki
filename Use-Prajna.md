@@ -24,3 +24,6 @@ _coming soon_
 ## Data Analytics Examples
 * [Examples for C# users](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/CSharpExamples)
 * [Examples for F# users](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples)
+
+## Ask Questions 
+For questions, feature requests, and feedback, please [open new issues](https://github.com/MSRCCS/Prajna/issues). 
