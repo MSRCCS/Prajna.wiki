@@ -16,7 +16,7 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
     `core.autocrlf = input`
 
     It can be done globally in [core] section of user's .gitconfig
-    
+  * Configure your editor to use LF as line endings. (Especially on windows)
 4. Once it is ready, submit a [pull request](https://help.github.com/articles/creating-a-pull-request/) for merging back to [MSRCCS/Prajna](https://github.com/MSRCCS/Prajna). 
   * Sometimes, there might be trivial commits that should be squashed before creating the pull request. Please read [here](https://github.com/ginatrapani/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit) and [here](http://makandracards.com/makandra/527-squash-several-git-commits-into-a-single-commit) on how to do it.
 5. The pull request will be built by AppVeyor, reviewed, and merged when taken.
@@ -46,6 +46,7 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
 4. Other VS tips
    * [Enable parallel build for F# projects](https://github.com/Microsoft/visualfsharp/pull/487#issuecomment-110292017)
    * [Visual F# Power Tools](http://fsprojects.github.io/VisualFSharpPowerTools/) is very useful when working on F#.
+   * [Strip'em](http://www.grebulon.com/software/stripem.php) helps on maintain using LF as line ending 
 
 ## Package Management
 
