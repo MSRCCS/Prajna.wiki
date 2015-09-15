@@ -10,5 +10,5 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
 2. Fork [MSRCCS/Prajna](https://github.com/MSRCCS/Prajna)
 3. Work on features or bug fixes in contributor's fork. 
 4. Once it is ready, submit a [pull request](https://help.github.com/articles/creating-a-pull-request/) for merging back to [MSRCCS/Prajna](https://github.com/MSRCCS/Prajna). 
-5. The pull request will be built by AppVeyor, reviewed, and merged when taken.
   * Sometimes, there might be trivial commits that should be squashed before creating the pull request. Please read [here](https://github.com/ginatrapani/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit) and [here](http://makandracards.com/makandra/527-squash-several-git-commits-into-a-single-commit) on how to do it.
+5. The pull request will be built by AppVeyor, reviewed, and merged when taken.
