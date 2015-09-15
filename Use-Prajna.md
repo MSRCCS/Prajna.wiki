@@ -2,7 +2,9 @@ This page contains information and instructions on using Prajna.
 
 ## Installation
 The Prajna package can be installed from [Nuget](https://www.nuget.org/packages/Prajna):
+
 > PM> Install-Package Prajna -Pre
+
 Please note that it is still in pre-release phase. 
 
 The package contains
