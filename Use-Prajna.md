@@ -7,8 +7,8 @@ Please note that it is still in pre-release phase.
 
 The package contains
 * Libraries (under lib/net45) that are used for develop Prajna applications
-** Prajna.dll
-** Prajna.Tools.dll
+ * Prajna.dll
+ * Prajna.Tools.dll
 * Prajna client (under tools/Client) that is to be deployed to a cluster. 
 * Deployment scripts (not added yet, _coming soon_)
 
