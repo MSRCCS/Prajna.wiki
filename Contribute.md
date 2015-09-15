@@ -36,3 +36,12 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
 
 ## Visual Studio
 
+1. Use Visual Studio 2015 to open Prajna.sln
+2. To build in VS, select "x64" in Solution Platforms drop-down, then build the solution.
+3. Unit test. Prajna uses [NUnit](http://www.nunit.org/index.php?p=docHome&r=2.6.4) as the test framework. 
+   * To run/debug the tests in VS, please install [NUnit Test Adapter](http://nunit.org/index.php?p=vsTestAdapter&r=2.6.4) for VS2015.
+   * In Test -> Test Settings -> Default Processor Architecture, select "x64"
+   * Open Test Explorer via Test -> Windows -> Test Explorer
+   * Rebuild the solution, the tests should show up in Test Explorer
+
+    
