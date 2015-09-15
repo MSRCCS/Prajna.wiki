@@ -15,5 +15,6 @@ The package contains
 ## Deployment
 _coming soon_
 
-## First Prajna Application
-_coming soon_
+## Data Analytics Examples
+* [Examples for C# users](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/CSharpExamples)
+* [Examples for F# users](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples)
