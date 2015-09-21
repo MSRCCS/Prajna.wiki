@@ -18,7 +18,7 @@ The package contains
 ## Deployment
 
 For now, there are two ways of using Prajna:
-* Use a [local cluster](wiki/Local-Cluster), which does not require a deployment.
+* Use a [local cluster](Local-Cluster), which does not require a deployment.
 * Deploy Prajna client to a set of windows machines, then form a cluster using some or all of them.
 
 ## Documentation
