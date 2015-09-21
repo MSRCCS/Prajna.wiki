@@ -18,7 +18,7 @@ The package contains
 ## Prajna Cluster
 For now, there are two different ways of setting up a Prajna Cluster:
 * Use a [local cluster](Local-Cluster), which does not require a deployment.
-* Deploy Prajna client to a set of windows machines, then form a cluster using some or all of them.
+* [Deploy Prajna client](Deploy-Prajna) to a set of windows machines, then form a cluster using some or all of them.
 
 ## Walk-through via examples
 Now with the cluster, we can meet our first example walk-through
