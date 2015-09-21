@@ -33,3 +33,13 @@ Console.WriteLine("Count = {0}", count);
 ```
 
 The computation is done via the transformations and actions on a [DSet](http://msrccs.github.io/Prajna/reference/prajna-api-csharp-dset-1.html), which represents a distributed dataset. 
+
+Finally, clean up the environment,
+
+```C#
+Prajna.Core.Environment.Cleanup();
+```
+
+## More C# Examples
+
+More C# examples can be found [here](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/CSharpExamples). More will be added over the time.
