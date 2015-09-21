@@ -15,9 +15,8 @@ The package contains
 * PrajnaClusterStatus (under tools/ClusterStatus): a simple GUI tool for getting some status of the cluster.
 * Deployment scripts (under tools/scripts).
 
-## Deployment
-
-For now, there are two ways of using Prajna:
+## Prajna Cluster
+For now, there are two different ways of setting up a Prajna Cluster:
 * Use a [local cluster](Local-Cluster), which does not require a deployment.
 * Deploy Prajna client to a set of windows machines, then form a cluster using some or all of them.
 
