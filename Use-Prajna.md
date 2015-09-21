@@ -15,7 +15,10 @@ The package contains
 * Deployment scripts (not added yet, _coming soon_)
 
 ## Deployment
-_coming soon_
+
+For now, there are two ways of using Prajna:
+* Use a local cluster, which does not require a deployment.
+* Deploy Prajna client to a set of windows machines, then form a cluster using some or all of them.
 
 ## Documentation
 * [Prajna: Cloud Service and Interactive Big Data Analytics (Distributed Platform Building Leverage Functional Programming)](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
