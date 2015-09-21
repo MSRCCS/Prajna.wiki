@@ -24,7 +24,7 @@ An extra argument can be provided it request authentication is desired:
 
 `-pwd somepasswd`
 
-Depending on the environment and user preference, the way to provision, deploy, and launch the client can vary. 
+Depending on the environment and user preference, the way to provision, deploy, and launch the client can vary. [A section](Deploy-Prajna#deployment-to-windows-cluster) below shows an example of using powershell scripts to deploy to a set of domain joined Windows machines.
 
 ## Cluster List File
 
