@@ -3,7 +3,12 @@ Prajna allows an application to create a local cluster. The local cluster is by 
 To create local cluster in code, simply do the following in C#:
 
 ```C#
+Prajna.Core.Environment.Init();
 var cluster = new Cluster("local[2]");
+
+// Use the cluster in other APIs
+
+Prajna.Core.Environment.Cleanup();
 ```
 
 The above code creates a local cluster with 2 nodes and returns a "cluster" object that will be supplied to other Prajna APIs. Use the "local[n]" syntax, one can create a local cluster with "n" nodes. 
