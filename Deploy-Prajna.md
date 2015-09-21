@@ -67,6 +67,7 @@ This section describes how to use provided Powershell scripts to deploy and laun
 ## Prerequisites
 
 For all target machines
+
 1. User needs to have a credential with admin privilege 
 2. PowerShell remote execution is enabled
 3. The ports that will be used by the client are opened
