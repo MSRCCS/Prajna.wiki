@@ -21,7 +21,7 @@ let cluster = Cluster("local[2]");
 Now, we are going to use the cluster to count the number of words of a document.
 
 ```C#
-let corpus = File.ReadAllLines(@"C:\GitHub\Prajna\samples\examples\FSharpExamples\pg1661.txt")
+let corpus = File.ReadAllLines(path-to-a-text-file)
 let count = 
     DSet<_>( Name = "WordCount", Cluster = cluster)
     |> DSet.distribute(corpus)
