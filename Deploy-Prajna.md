@@ -8,7 +8,7 @@ The essential of Prajna deployment to a cluster (or just a set of machines) is t
 
 A Prajna client is going to use 
 * a port for accepting job requests
-* a range of ports to communicate between peers
+* a range of ports for jobs
 
 So the most basic requirement for a machine is to open these ports. Thereafter, the Prajna client can be launched using these ports. Of course, these machines need to be accessible from the machine where user runs Prajna applications.
 
