@@ -1,4 +1,4 @@
-## The First Prajna example walk-through 
+## The First Prajna C# example walk-through 
 
 First of all, in VS2015, create a C# Windows Console Application. Please set the solution platform as _"x64"_. Currently, Prajna is x64 only. 
 
