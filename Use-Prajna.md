@@ -20,18 +20,14 @@ For now, there are two different ways of setting up a Prajna Cluster:
 * Use a [local cluster](Local-Cluster), which does not require a deployment.
 * Deploy Prajna client to a set of windows machines, then form a cluster using some or all of them.
 
-## Walk-through via examples.
+## Walk-through via examples
 Now with the cluster, we can meet our first example walk-through
-* For C# users: [The first C# example walk-through](C%23-Examples#the-first-prajna-c-example-walk-through)
-* For F# users: [The first F# example walk-through](F%23-Examples#the-first-prajna-f-example-walk-through)
+* For C# users: [The first C# example walk-through](C%23-Examples#the-first-prajna-c-example-walk-through), and [more examples](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/CSharpExamples)
+* For F# users: [The first F# example walk-through](F%23-Examples#the-first-prajna-f-example-walk-through), and [more examples](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples)
 
 ## Documentation
 * [Prajna: Cloud Service and Interactive Big Data Analytics (Distributed Platform Building Leverage Functional Programming)](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
 * [API references](http://msrccs.github.io/Prajna/reference/index.html)
-
-## Data Analytics Examples
-* [Examples for C# users](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/CSharpExamples)
-* [Examples for F# users](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples)
 
 ## Ask Questions 
 For questions, feature requests, and feedback, please [open new issues](https://github.com/MSRCCS/Prajna/issues). 
