@@ -94,7 +94,7 @@ It will prompt a dialog for input the credential. Here also assumes that the cre
     
     PS> .\Deploy-Clients.ps1 -ComputerNames @("Machine1", "Machine2", "Machine3") -SourceLocation ..\..\Client -ClientLocation C:\Deployment\PrajnaClient -Port 1005 -JobPortRange 1250-1299 -Cred $Cred
 
-Once the deployment is done, user can construct a [Cluster List File](#Cluster List File)
+Once the deployment is done, user can construct a [Cluster List File](Deploy-Prajna#cluster-list-file)
 
 ## Other scripts
 
