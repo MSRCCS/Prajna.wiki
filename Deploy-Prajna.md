@@ -32,14 +32,14 @@ Once the client is deployed to a set of machines. User needs to construct a clus
 
 It is a plain-text file with an ".lst" extension. An example looks like
   
-      MyCluster,1005
-      Machine0
-      Machine1
-      Machine2
+   MyCluster,1005
+   Machine0
+   Machine1
+   Machine2
   
 The first line specifies "ClusterName,Port,Password". ClusterName is a unique identifier of the cluster that the runtime will use. Port is what specified by "-job" argument during client launch. If the client is launched with a "-pwd" argument, please also specify the password, thus the first line becomes
 
-      MyCluster,1005,somepasswd
+   MyCluster,1005,somepasswd
 
 ## Verify the deployment
 Use a tool called PrajnaClusterStatus.exe
