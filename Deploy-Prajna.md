@@ -14,4 +14,83 @@ So the most basic requirement for a machine is to open these ports. Thereafter, 
 
 The client is called "PrajnaClient.exe"
 * For user of the [Nuget package](Use-Prajna#installation), when the Prajna package is installed, the client and its dependencies are located in subfolder _"tools\Client"_
-* For user of the GitHub source code, after the source tree is built, the client and its dependencies are located in subfolder _"bin\ReleaseX64\Client"_ or _"bin\DebugX64\Client"_
+* For user of the [GitHub source code](https://github.com/MSRCCS/Prajna), after the source tree is [built](Contribute#build), the client and its dependencies are located in subfolder _"bin\ReleaseX64\Client"_ or _"bin\DebugX64\Client"_
+
+To launch the client, use the following arguments:
+
+`-port 1005 -jobports 1250-1300`
+
+An extra argument can be provided it request authentication is desired:
+
+`-pwd somepasswd`
+
+Depending on the environment and user preference, the way to provision, deploy, and launch the client can vary. 
+
+## Cluster List File
+
+Once the client is deployed to a set of machines. User needs to construct a cluster list file that the Prajna application will use.
+
+It is a plain-text file with an ".lst" extension. An example looks like
+  
+      MyCluster,1005
+      Machine0
+      Machine1
+      Machine2
+  
+The first line specifies "ClusterName,Port,Password". ClusterName is a unique identifier of the cluster that the runtime will use. Port is what specified by "-job" argument during client launch. If the client is launched with a "-pwd" argument, please also specify the password, thus the first line becomes
+
+      MyCluster,1005,somepasswd
+
+## Verify the deployment
+Use a tool called PrajnaClusterStatus.exe
+* For user of the [Nuget package](Use-Prajna#installation), it is located in subfolder _"tools\ClusterStatus"_
+* For user of the [GitHub source code](https://github.com/MSRCCS/Prajna), after the source tree is built, it is located in subfolder _"bin\ReleaseX64\ClusterStatus"_ or _"bin\DebugX64\ClusterStatus"_
+
+If the tool is able to show the disk usages etc on the target machines, it means the deployment is successful.
+
+## Use the Cluster
+
+Prajna applications can construct the cluster object by supplying the path to this list file (with C#):
+
+```C#
+var cluster = new Cluster(pathToLstFile);
+```
+
+# Deployment to Windows Cluster
+
+This section describes how to use provided Powershell scripts to deploy and launch the Prajna client on a cluster of windows domain-joined machines.
+
+## Scripts
+* For user of the [Nuget package](Use-Prajna#installation), the scripts are located in _"tools\Scripts\WindowsDomainCluster"_
+* For user of the [GitHub source code](https://github.com/MSRCCS/Prajna), the scripts are located at _"src\Scripts\WindowsDomainCluster"_
+
+## Prerequisites
+
+For all target machines
+1. User needs to have a credential with admin privilege 
+2. PowerShell remote execution is enabled
+3. The ports that will be used by the client are opened
+
+The scripts like  _"Deploy-Clients.ps1"_ assumes user has the same credential for all target machines, and uses the same ports and the same deployment location for all machines. 
+
+## Deployment
+In PowerShell, cd to the folder where the scripts locate, and invoke _"Deploy-Clients.ps1"_
+  
+    PS>  .\Deploy-Clients.ps1 -ComputerNames @("Machine1", "Machine2", "Machine3") -SourceLocation ..\..\Client -ClientLocation C:\Deployment\PrajnaClient -Port 1005 -JobPortRange 1250-1299
+  
+* -ComputerNames specifies an array of target machines
+* -SourceLocation specifies the absolute or relative path to the folder that contains the client
+* -ClientLocation specifies the path to put the client on target machines
+* -Port specifies the port for the client to accept job requests
+* -JobPortRange specifies the range of ports to be used by the client
+
+To enable authentication, add an extra "-Password" parameter to pass in a string of desired password.
+
+If an explict credential is required for executing powershell command on remote machines, 
+    
+    PS> $Cred = Get-Credential
+    
+It will prompt a dialog for input the credential. Here also assumes that the credential is the same for all remote machines. Then
+    
+    PS> .\Deploy-Clients.ps1 -ComputerNames @("Machine1", "Machine2", "Machine3") -SourceLocation ..\..\Client -ClientLocation C:\Deployment\PrajnaClient -Port 1005 -JobPortRange 1250-1299 -Cred $Cred
+
