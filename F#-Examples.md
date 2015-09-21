@@ -39,7 +39,7 @@ Finally, clean up the environment,
 Environment.Cleanup();
 ```
 
-## More C# Examples
+## More F# Examples
 
 More F# examples can be found [here](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples). More will be added over the time.
 
