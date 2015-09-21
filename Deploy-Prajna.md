@@ -94,3 +94,15 @@ It will prompt a dialog for input the credential. Here also assumes that the cre
     
     PS> .\Deploy-Clients.ps1 -ComputerNames @("Machine1", "Machine2", "Machine3") -SourceLocation ..\..\Client -ClientLocation C:\Deployment\PrajnaClient -Port 1005 -JobPortRange 1250-1299 -Cred $Cred
 
+## Other scripts
+
+* Start-Clients.ps1 : start clients on machines by specify the location of the clients on the machines, for example
+  
+     PS> .\Start-Clients.ps1 -ComputerNames @("Machine1", "Machine2", "Machine3") -ClientLocation C:\Deployment\PrajnaClient -Port 1005 -JobPortRange 1250-1299 -ShutdownRunningClients $true
+  
+* Stop-Clients.ps1: stop clients on machines by specify the location of the clients on the machines
+     
+     PS> .\Stop-Clients.ps1 -ComputerNames @("Machine1", "Machine2", "Machine3") -ClientLocation C:\Deployment\PrajnaClient
+  
+* Start-Client.ps1 : start the client on a single machine
+* Stop-Client.ps1: stop the client on a single machine
