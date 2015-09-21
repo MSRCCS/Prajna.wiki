@@ -59,6 +59,6 @@ Prajna uses [Paket](https://fsprojects.github.io/Paket/) for package management.
 2. Reference a package for a project. Edit/Add the [paket.references](https://fsprojects.github.io/Paket/references-files.html) file, then run paket update.
 
 ## Use Prajna
-Contributors are effectively also users. Please refer to (Use Prajna)[Use Prajna] for how to use Prajna with either [Local Cluster](Local Cluster) or a [deployment](Deploy Prajna) to a Windows cluster.
+Contributors are effectively also users. Please refer to [Use Prajna](Use Prajna) for how to use Prajna with either [Local Cluster](Local Cluster) or a [deployment](Deploy Prajna) to a Windows cluster.
 ## Discussions and Questions
 For discussions, questions, and feedback, please [open new issues](https://github.com/MSRCCS/Prajna/issues).
