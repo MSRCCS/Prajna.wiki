@@ -4,6 +4,8 @@ First of all, in VS2015, create a F# Windows Console Application. Please set the
 
 Then, [install Prajna from Nuget](Use-Prajna#installation). (For user who builds Prajna from source code directly, please add references to locally built Prajna dlls directly (located in _"bin/DebugX64/CoreLib"_ or _"bin/ReleaseX64/CoreLib"_)
 
+(Note: Prajna does not work with F# Interactive yet, please try the example with a console application.)
+
 Now, add the following namespaces
 
 ```F#
