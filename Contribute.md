@@ -46,7 +46,7 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
 4. Other VS tips
    * [Enable parallel build for F# projects](https://github.com/Microsoft/visualfsharp/pull/487#issuecomment-110292017)
    * [Visual F# Power Tools](http://fsprojects.github.io/VisualFSharpPowerTools/) is very useful when working on F#.
-   * [Strip'em](http://www.grebulon.com/software/stripem.php) helps on maintain using LF as line ending 
+   * [Strip'em](http://www.grebulon.com/software/stripem.php) helps maintain using LF as line ending 
 
 ## Package Management
 
