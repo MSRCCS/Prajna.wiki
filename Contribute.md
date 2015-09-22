@@ -60,5 +60,10 @@ Prajna uses [Paket](https://fsprojects.github.io/Paket/) for package management.
 
 ## Use Prajna
 Contributors are effectively also users. Please refer to [Use Prajna](Use Prajna) for how to use Prajna with either [Local Cluster](Local Cluster) or a [deployment](Deploy Prajna) to a Windows cluster.
+
+## Prajna internals
+
+* [Prajna: Cloud Service and Interactive Big Data Analytics](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
+
 ## Discussions and Questions
 For discussions, questions, and feedback, please [open new issues](https://github.com/MSRCCS/Prajna/issues).
