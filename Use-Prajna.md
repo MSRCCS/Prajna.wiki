@@ -29,5 +29,11 @@ Now with the cluster, we can meet our first example walk-through
 * [Prajna: Cloud Service and Interactive Big Data Analytics](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
 * [API references](http://msrccs.github.io/Prajna/reference/index.html)
 
+## Source code on demand
+
+The PDBs shipped in the Nuget packages are [source indexed](https://msdn.microsoft.com/en-us/library/windows/desktop/ms680641(v=vs.85).aspx) using [SourceLink](http://ctaggart.github.io/SourceLink/). It allows users to download on demand the exact version of the source files that were used to build the nuget package while debugging from Visual Studio. To take advantage of the source index PDBs, please [enable the source server support in Visual Studio](http://ctaggart.github.io/SourceLink/visualstudio.html). 
+
+When debugging, user can step directly into the source code of Prajna. The source code is downloaded on demand. For F# users, if [Visual F# Power Tools](https://fsprojects.github.io/VisualFSharpPowerTools/) is installed, you can hit F12 and view you source code during design time. 
+
 ## Ask Questions 
 For questions, feature requests, and feedback, please [open new issues](https://github.com/MSRCCS/Prajna/issues). 
