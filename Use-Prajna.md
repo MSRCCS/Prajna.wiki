@@ -26,7 +26,7 @@ Now with the cluster, we can meet our first example walk-through
 * For F# users: [The first F# example walk-through](F%23-Examples#the-first-prajna-f-example-walk-through), and [more examples](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples)
 
 ## Documentation
-* [Prajna: Cloud Service and Interactive Big Data Analytics (Distributed Platform Building Leverage Functional Programming)](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
+* [Prajna: Cloud Service and Interactive Big Data Analytics](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
 * [API references](http://msrccs.github.io/Prajna/reference/index.html)
 
 ## Ask Questions 
