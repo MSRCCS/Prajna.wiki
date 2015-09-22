@@ -46,5 +46,5 @@ Environment.Cleanup();
 More F# examples can be found [here](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples). More will be added over the time.
 
 ## Documentation
-* [Prajna: Cloud Service and Interactive Big Data Analytics (Distributed Platform Building Leverage Functional Programming)](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
+* [Prajna: Cloud Service and Interactive Big Data Analytics](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
 * [API references](http://msrccs.github.io/Prajna/reference/index.html)
