@@ -34,6 +34,10 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
   * build D: incremental build of DebugX64
   * build R: incremental build of ReleaseX64
 
+4. Run Unit Tests
+
+"build", "build Debug", and "build Release" will also run unit tests as part of the build. The UT uses NUnit, the runner of which still depends on .Net 2.0. If .Net 2.0 was not installed on the machine, there'll be a build error. To install .Net 2.0, please use "Turn Windows features on or off",  select ".Net Framework 3.5 (includes .Net 2.0 and 3.0). 
+
 ## Visual Studio
 
 1. Use Visual Studio 2015 to open Prajna.sln
