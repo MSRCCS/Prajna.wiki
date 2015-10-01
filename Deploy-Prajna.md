@@ -10,7 +10,7 @@ A Prajna client is going to use
 * a port for accepting job requests
 * a range of ports for jobs
 
-So the most basic requirement for a machine is to open these ports. Thereafter, the Prajna client can be launched using these ports. Of course, these machines need to be accessible from the machine where user runs Prajna applications.
+So the most basic requirement for a machine is to [open these ports](http://windows.microsoft.com/en-us/windows/open-port-windows-firewall). Thereafter, the Prajna client can be launched using these ports. Of course, these machines need to be accessible from the machine where user runs Prajna applications.
 
 The client is called "PrajnaClient.exe"
 * For user of the [Nuget package](Use-Prajna#installation), when the Prajna package is installed, the client and its dependencies are located in subfolder _"tools\Client"_
@@ -72,7 +72,7 @@ For all target machines
 
 1. User needs to have a credential with admin privilege 
 2. PowerShell remote execution is enabled
-3. The ports that will be used by the client are opened
+3. The ports that will be used by the client are [opened](http://windows.microsoft.com/en-us/windows/open-port-windows-firewall)
 
 The scripts like  _"Deploy-Clients.ps1"_ assumes user has the same credential for all target machines, and uses the same ports and the same deployment location for all machines. 
 
