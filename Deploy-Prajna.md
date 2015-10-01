@@ -71,7 +71,7 @@ This section describes how to use provided Powershell scripts to deploy and laun
 For all target machines
 
 1. User needs to have a credential with admin privilege 
-2. PowerShell remote execution is enabled
+2. [PowerShell remote execution](https://technet.microsoft.com/en-us/magazine/ff700227.aspx) is enabled
 3. The ports that will be used by the client are [opened](http://windows.microsoft.com/en-us/windows/open-port-windows-firewall)
 
 The scripts like  _"Deploy-Clients.ps1"_ assumes user has the same credential for all target machines, and uses the same ports and the same deployment location for all machines. 
