@@ -9,15 +9,15 @@ Then, [install Prajna from Nuget](Use-Prajna#installation). (For user who builds
 Now, add the following namespaces
 
 ```F#
-open Prajna.Core;
-open Prajna.Api.FSharp;
+open Prajna.Core
+open Prajna.Api.FSharp
 ```
 
 The next step is to [create a cluster object](Use-Prajna#prajna-cluster). For this walk-through, assume we use a [local cluster](Local Cluster) with 2 nodes.
 
 ```F#
 Environment.Init();
-let cluster = Cluster("local[2]");
+let cluster = Cluster("local[2]")
 ```
 
 Now, we are going to use the cluster to count the number of words of a document.
