@@ -38,7 +38,7 @@ The computation is done via the transformations and actions on a [DSet](http://m
 Finally, clean up the environment,
 
 ```F#
-Environment.Cleanup();
+Environment.Cleanup()
 ```
 
 ## More F# Examples
