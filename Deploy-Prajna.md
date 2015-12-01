@@ -64,7 +64,7 @@ This section describes how to use provided Powershell scripts to deploy and laun
 
 ## Scripts
 * For user of the [Nuget package](Use-Prajna#installation), the scripts are located in _"tools\Scripts\WindowsDomainCluster"_
-* For user of the [GitHub source code](https://github.com/MSRCCS/Prajna), the scripts are located at _"src\Scripts\WindowsDomainCluster"_
+* For user of the [GitHub source code](https://github.com/MSRCCS/Prajna), the scripts are located at _"scripts\WindowsDomainCluster"_
 
 ## Prerequisites
 
