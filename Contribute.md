@@ -37,6 +37,7 @@ The below assumes the knowledge of using [Git](https://git-scm.com/), and Git ha
 4. Run Unit Tests
 
 "build", "build Debug", and "build Release" will also run unit tests as part of the build. The UT uses NUnit, the runner of which still depends on .Net 2.0. If .Net 2.0 was not installed on the machine, there'll be a build error. To install .Net 2.0, please use [Turn Windows features on or off](http://windows.microsoft.com/en-us/windows/turn-windows-features-on-off#1TC=windows-7),  select ".Net Framework 3.5 (includes .Net 2.0 and 3.0). 
+Note: Prajna tests include component micro-benchmarks marked with the NUnit "Performance" category. These test are excluded from the build for speed, but are still run by the Run All Tests command in Visual Studio.
 
 ## Visual Studio
 
