@@ -25,6 +25,8 @@ Now with the cluster, we can meet our first example walk-through
 * For C# users: [The first C# example walk-through](C%23-Examples#the-first-prajna-c-example-walk-through), and [more examples](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/CSharpExamples)
 * For F# users: [The first F# example walk-through](F%23-Examples#the-first-prajna-f-example-walk-through), and [more examples](https://github.com/MSRCCS/Prajna/tree/master/samples/examples/FSharpExamples)
 
+Prajna is built and supported in x64 configuration. Please build your project using x64 configuration, and remove AnyCPU configuration. 
+
 ## Documentation
 * [Prajna: Cloud Service and Interactive Big Data Analytics](http://msrccs.github.io/Prajna/paper/Prajna_v1.pdf)
 * [API references](http://msrccs.github.io/Prajna/reference/index.html)
