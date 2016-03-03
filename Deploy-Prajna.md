@@ -43,6 +43,20 @@ The first line specifies "ClusterName,Port,Password". ClusterName is a unique id
 
 `MyCluster,1005,somepasswd`
 
+Because currently Prajna uses ClusterName as an identifier and caches cluster's information, when the nodes (or its port) in the cluster changes, please make sure to use a different ClusterName. Otherwise, some unsupported behavior may happen. 
+
+Prajna may use a cluster each different port used by each node. In such a case, the cluster file became:
+
+```  
+MyCluster,1005
+Machine0,port0
+Machine1,port1
+Machine2,port2
+```
+
+Prajna may also use a cluster with multiple daemon run on each node. This is typically used for situation when there are 
+multiple resources to be used by a cluster. 
+
 ## Verify the deployment
 Use a tool called PrajnaClusterStatus.exe
 * For user of the [Nuget package](Use-Prajna#installation), it is located in subfolder _"tools\ClusterStatus"_
