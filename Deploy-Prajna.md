@@ -43,7 +43,7 @@ The first line specifies "ClusterName,Port,Password". ClusterName is a unique id
 
 `MyCluster,1005,somepasswd`
 
-Because currently Prajna uses ClusterName as an identifier and caches cluster's information, when the nodes (or its port) in the cluster changes, please make sure to use a different ClusterName. Otherwise, some unsupported behavior may happen. 
+Because currently Prajna uses ClusterName as an identifier and caches cluster's information, when the nodes (or its port) in the cluster changes, please make sure to use a different ClusterName. Otherwise, some strange behavior may happen. 
 
 Prajna may use a cluster each different port used by each node. In such a case, the cluster file became:
 
@@ -55,7 +55,7 @@ Machine2,port2
 ```
 
 Prajna may also use a cluster with multiple daemon run on each node. This is typically used for situation when there are 
-multiple resources to be used by a cluster. 
+multiple physical resources on one node. For example, in a GPU cluster, a physical machine may have multiple GPUs, a Prajna daemon can be started for each GPU. 
 
 ## Verify the deployment
 Use a tool called PrajnaClusterStatus.exe
